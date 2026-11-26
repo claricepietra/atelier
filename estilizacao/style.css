@@ -289,7 +289,7 @@ p {
   gap: 10px;
 }
 
-.rodape-links h6 {
+.rodape-links h3 {
   font-style: italic;
   font-size: 1.2rem;
   color: var(--dourado-escuro);
