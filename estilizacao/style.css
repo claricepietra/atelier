@@ -21,7 +21,7 @@ body {
   color: var(--texto);
   overflow-x: hidden;
   min-height: 100vh;
-  /* faixa rosa no topo da página, creme no resto */
+  /* faixa rosa */
   background: linear-gradient(
     to top,
     var(--rosa) 0,
@@ -100,9 +100,11 @@ p {
   color: var(--dourado);
   font-size: clamp(3.6rem, 12vw, 7rem);
   line-height: 0.82;
-  letter-spacing: -0.02em;
+  letter-spacing: 0.10em;
   width: min-content;
   text-indent: 0.5em;
+  text-shadow: 5px 5px 0 rgba(168, 133, 26, 0.35);
+   -webkit-text-stroke: 0.8px var(--dourado);
 }
 
 #home h2 {
@@ -143,6 +145,10 @@ p {
   width: min-content;
   text-indent: 0.5em;
   margin: 70px;
+   -webkit-text-stroke: 0.8px var(--dourado);
+     font-style: italic;
+
+
 }
 
 .SobreNos p {
@@ -325,4 +331,5 @@ p {
     grid-template-columns: 1fr;
     gap: 32px;
   }
+  
 }
